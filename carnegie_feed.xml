@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python Playwright RSS Generator</generator>
     <language>ru</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:43:56 +0000</lastBuildDate>
-    <item>
-      <title>Муки выбора. Что означает для России новое обострение в Йемене</title>
-      <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-yemen-domestic-influence</link>
-      <description>В предыдущие, более тихие годы российская поддержка «Ансар Аллах» была не так заметна, но сейчас, в условиях эскалации и успехов повстанцев, Москве будет все труднее дистанцироваться от них.</description>
-      <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-yemen-domestic-influence</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Вечер в Ялту. Как Путин использует Украину, чтобы получить Европу</title>
-      <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-europe-ambitions</link>
-      <description>Нынешний повод для раздела Европы — прекращение войны в Украине: а если Европа не даст себя разделить, то и война не прекратится.</description>
-      <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-europe-ambitions</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 20:39:42 +0000</lastBuildDate>
     <item>
       <title>Пределы разворота. Как далеко может зайти сближение Сеула с Москвой</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/south-korea-russia-political-pivot</link>
@@ -100,46 +86,53 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Россия без Вучича. Удастся ли Кремлю сохранить влияние на Балканах</title>
+      <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-balkan-influence-change</link>
+      <description>Для политики Кремля в Сербии и на Балканах в целом настали непростые времена, но было бы преждевременно утверждать, что эпоха российского влияния закончилась.</description>
+      <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-balkan-influence-change</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Снарядный союз. К чему приведет сближение России и Северной Кореи</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-north-korea-alliance-meaning</link>
       <description>Снарядный союз. К чему приведет сближение России и Северной Кореи</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-north-korea-alliance-meaning</guid>
-      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 20:39:42 +0000</pubDate>
     </item>
     <item>
       <title>Два крыла власти. Как юбилей патриарха Кирилла стал вехой во внутренней и внешней политике России</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-church-partiarch-birthday</link>
       <description>Два крыла власти. Как юбилей патриарха Кирилла стал вехой во внутренней и внешней политике России</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-church-partiarch-birthday</guid>
-      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 20:39:42 +0000</pubDate>
     </item>
     <item>
       <title>Под воображаемым Лениным. Иван Толстой о казусе Святополк-Мирского</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/mirsky-emigration-return</link>
       <description>Под воображаемым Лениным. Иван Толстой о казусе Святополк-Мирского</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/mirsky-emigration-return</guid>
-      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 20:39:42 +0000</pubDate>
     </item>
     <item>
       <title>Пророк путинизма. Что мы проглядели в фильмах Звягинцева</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-zvyagintsev-films-predictions</link>
       <description>Пророк путинизма. Что мы проглядели в фильмах Звягинцева</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-zvyagintsev-films-predictions</guid>
-      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 20:39:42 +0000</pubDate>
     </item>
     <item>
       <title>Гагаузский синдром. Почему выигрыш противника Санду стал поражением Кремля</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-gagauzia-election-reaction</link>
       <description>Гагаузский синдром. Почему выигрыш противника Санду стал поражением Кремля</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-gagauzia-election-reaction</guid>
-      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 20:39:42 +0000</pubDate>
     </item>
     <item>
       <title>Эволюция запретов. Что ждет российскую границу со странами Балтии</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-baltic-states-border-closure</link>
       <description>Из-за звучащих из Москвы угроз сохранение открытой границы начинает выглядеть как уступка под российским давлением. А противников закрытия, защищающих собственные интересы, воспринимают как сторонников сотрудничества с Москвой, которое они на самом деле восстанавливать не намерены.</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-baltic-states-border-closure</guid>
-      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 20:39:42 +0000</pubDate>
     </item>
   </channel>
 </rss>

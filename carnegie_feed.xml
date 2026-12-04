@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python Playwright RSS Generator</generator>
     <language>ru</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:54:42 +0000</lastBuildDate>
-    <item>
-      <title>Конт(р)акт с Родиной. Что письма российских военных рассказывают о войне</title>
-      <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-recruitment-letters</link>
-      <description>Мы наглядно наблюдаем, как разрушается вера в государство и в войну, на которую оно позвало не через политическое прозрение и не через сочувствие к Украине, а через личный опыт обмана.</description>
-      <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-recruitment-letters</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>В режиме ожидания. Кто станет лидером «партии мира» в Украине</title>
-      <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/ukraine-politics-among-russia-war</link>
-      <description>Агрессивное упорство Путина, согласного только на капитуляцию Украины, подрывает потенциальное формирование «партии мира» в Украине лучше любой внутренней патриотической пропаганды.</description>
-      <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/ukraine-politics-among-russia-war</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 07:43:56 +0000</lastBuildDate>
     <item>
       <title>Муки выбора. Что означает для России новое обострение в Йемене</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-yemen-domestic-influence</link>
@@ -107,46 +93,53 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Неучтены и непризнаны. Как воюющие диктатуры обращаются со своими потерями</title>
+      <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-war-deaths-managment</link>
+      <description>Россия хоронит всех, кого может, там, где они жили до отправки в Украину, — как погибших вахтовиков. Никакой централизованной концепции СВО-кладбищ нет, а бытовой цинизм происходящего успешно нивелирует вялые попытки социального мифотворчества.</description>
+      <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-war-deaths-managment</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Снарядный союз. К чему приведет сближение России и Северной Кореи</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-north-korea-alliance-meaning</link>
       <description>Снарядный союз. К чему приведет сближение России и Северной Кореи</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-north-korea-alliance-meaning</guid>
-      <pubDate>Thu, 03 Dec 2026 06:54:42 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
     </item>
     <item>
       <title>Два крыла власти. Как юбилей патриарха Кирилла стал вехой во внутренней и внешней политике России</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-church-partiarch-birthday</link>
       <description>Два крыла власти. Как юбилей патриарха Кирилла стал вехой во внутренней и внешней политике России</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-church-partiarch-birthday</guid>
-      <pubDate>Thu, 03 Dec 2026 06:54:42 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
     </item>
     <item>
       <title>Под воображаемым Лениным. Иван Толстой о казусе Святополк-Мирского</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/mirsky-emigration-return</link>
       <description>Под воображаемым Лениным. Иван Толстой о казусе Святополк-Мирского</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/mirsky-emigration-return</guid>
-      <pubDate>Thu, 03 Dec 2026 06:54:42 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
     </item>
     <item>
       <title>Пророк путинизма. Что мы проглядели в фильмах Звягинцева</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-zvyagintsev-films-predictions</link>
       <description>Пророк путинизма. Что мы проглядели в фильмах Звягинцева</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-zvyagintsev-films-predictions</guid>
-      <pubDate>Thu, 03 Dec 2026 06:54:42 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
     </item>
     <item>
       <title>Гагаузский синдром. Почему выигрыш противника Санду стал поражением Кремля</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-gagauzia-election-reaction</link>
       <description>Гагаузский синдром. Почему выигрыш противника Санду стал поражением Кремля</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-gagauzia-election-reaction</guid>
-      <pubDate>Thu, 03 Dec 2026 06:54:42 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
     </item>
     <item>
       <title>Эволюция запретов. Что ждет российскую границу со странами Балтии</title>
       <link>https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-baltic-states-border-closure</link>
       <description>Из-за звучащих из Москвы угроз сохранение открытой границы начинает выглядеть как уступка под российским давлением. А противников закрытия, защищающих собственные интересы, воспринимают как сторонников сотрудничества с Москвой, которое они на самом деле восстанавливать не намерены.</description>
       <guid isPermaLink="false">https://carnegieendowment.org/ru/russia-eurasia/politika/2026/12/russia-baltic-states-border-closure</guid>
-      <pubDate>Thu, 03 Dec 2026 06:54:42 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 07:43:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
